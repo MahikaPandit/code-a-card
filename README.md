@@ -1,6 +1,8 @@
 # 🎄 Code a Card
 
-A holiday card that's already built. Your job is to **make it yours** and learn Git along the way: **fork → clone → change → commit → push**.
+Welcome to the WCS Code a Card workshop!
+
+This is holiday card that's already built. Your job is to **make it yours** and learn Git along the way: **fork → clone → change → commit → push**.
 
 ## The files
 
