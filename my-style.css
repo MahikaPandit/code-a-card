@@ -1,0 +1,44 @@
+/* ============================================================
+   ✏️  YOUR STYLES. Change anything in here!
+   Save, then refresh index.html in your browser to see it.
+   Colors can be names (red), hex codes (#ff0000), or rgb(255, 0, 0).
+   Pick colors at: https://htmlcolorcodes.com
+   ============================================================ */
+
+:root {
+  /* Page background (it fades between these two colors) */
+  --background-top: #1f4f7a;
+  --background-bottom: #0f2a4a;
+
+  /* The card */
+  --card-color: #f7fbff;      /* the paper */
+  --border-color: #3a8dde;    /* the thick border on the front */
+  --text-color: #14304f;      /* the message inside */
+  --title-color: #3a8dde;     /* "Happy Holidays!" and your name */
+
+  /* Fonts. Try: "Pacifico", "Bebas Neue", "Fraunces", "Nunito", "Courier New" */
+  --title-font: "Fraunces";
+  --message-font: "Nunito";
+
+  /* Sizes */
+  --title-size: 40px;
+  --message-size: 18px;
+  --card-width: 360px;
+  --corner-roundness: 18px;   /* 0px = sharp corners */
+}
+
+/* ------------------------------------------------------------
+   🌟 Bonus ideas: uncomment one (delete the /* and */ around it)
+   ------------------------------------------------------------ */
+
+/* Make the title glow
+h1 { text-shadow: 0 0 12px gold; }
+*/
+
+/* Dotted border instead of solid
+.front { border-style: dotted; }
+*/
+
+/* Tilt the card a little
+.card { rotate: -3deg; }
+*/

@@ -1,0 +1,114 @@
+/* The card's layout. You don't need to edit this file.
+   Change colors and fonts in my-style.css instead. */
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+
+body {
+  font-family: var(--message-font), system-ui, sans-serif;
+  background: radial-gradient(circle at 30% 20%, var(--background-top), var(--background-bottom) 70%);
+  color: var(--text-color);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 24px;
+}
+
+.to {
+  margin: 0;
+  color: var(--card-color);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- Card ---------- */
+.card {
+  width: min(var(--card-width), 86vw);
+  aspect-ratio: 5 / 7;
+  position: relative;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.9s cubic-bezier(.2, .8, .2, 1);
+  font: inherit;
+  color: inherit;
+}
+.card.open { transform: rotateY(180deg); }
+.card:focus-visible { outline: 3px dashed var(--border-color); outline-offset: 8px; }
+
+.face {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--corner-roundness);
+  background: var(--card-color);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 28px;
+  text-align: center;
+}
+.front { border: 10px solid var(--border-color); }
+.inside { transform: rotateY(180deg); }
+
+.cover-emoji { font-size: 72px; line-height: 1; margin-bottom: 12px; }
+
+h1 {
+  font-family: var(--title-font), Georgia, serif;
+  font-weight: 800;
+  font-size: var(--title-size);
+  line-height: 1.1;
+  margin: 0;
+  color: var(--title-color);
+}
+
+.hint {
+  position: absolute;
+  bottom: 26px;
+  margin: 0;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  opacity: 0.6;
+}
+
+.message {
+  font-size: var(--message-size);
+  line-height: 1.55;
+  margin: 0 0 14px;
+}
+
+.from {
+  font-family: var(--title-font), Georgia, serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--title-color);
+  margin: 12px 0 0;
+}
+
+/* ---------- Falling emoji ---------- */
+#sky { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.flake {
+  position: absolute;
+  top: -40px;
+  animation: fall linear infinite;
+  opacity: 0.85;
+}
+@keyframes fall {
+  to { transform: translate(var(--drift), 110vh) rotate(360deg); }
+}

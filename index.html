@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Holiday Card For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;700&family=Pacifico&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="card.css" />
+  <link rel="stylesheet" href="my-style.css" />
+</head>
+
+<!-- ✏️ Change the emoji that fall from the sky (separate them with spaces) -->
+<body data-falling="❄️ ⛄ ✨">
+
+  <div id="sky" aria-hidden="true"></div>
+
+  <main>
+    <!-- ✏️ Who is the card for? -->
+    <p class="to">To: Friends &amp; Family</p>
+
+    <button id="card" class="card" aria-label="Open the card">
+
+      <!-- ===== FRONT OF THE CARD ===== -->
+      <div class="face front">
+        <!-- ✏️ Big emoji on the cover -->
+        <div class="cover-emoji">🎄</div>
+        <!-- ✏️ Big words on the cover -->
+        <h1>Happy Holidays!</h1>
+        <p class="hint">tap to open</p>
+      </div>
+
+      <!-- ===== INSIDE THE CARD ===== -->
+      <div class="face inside">
+        <!-- ✏️ Your message. Add more <p> lines for more paragraphs -->
+        <p class="message">Wishing you a cozy season full of warm drinks, good food, and even better people.</p>
+        <p class="message">Thanks for being in my life!</p>
+
+        <!-- ✏️ Sign your name -->
+        <p class="from">— Your Name</p>
+      </div>
+
+    </button>
+  </main>
+
+  <script src="card.js"></script>
+</body>
+</html>
