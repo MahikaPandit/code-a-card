@@ -50,7 +50,7 @@ Refresh your fork on GitHub. Your changes are there! 🎉
 We'll add a new feature to this repo during the workshop. Connect to it once:
 
 ```bash
-git remote add release https://github.com/OWNER/code-a-card.git
+git remote add release https://github.com/hansuja-yalavarthi/code-a-card.git
 ```
 
 Then pull in the update:
